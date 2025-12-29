@@ -1,0 +1,5 @@
+streamlit
+opencv-python-headless
+numpy
+ffmpeg-python
+yt-dlp
